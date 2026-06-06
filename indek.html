@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Coding - พลิกโฉมการเขียนโปรแกรม</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .vibe-gradient { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
+        section { scroll-margin-top: 5rem; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-indigo-600">Vibe Coding</h1>
+            <div class="space-x-6">
+                <a href="#about" class="hover:text-indigo-600 transition">รู้จัก</a>
+                <a href="#concept" class="hover:text-indigo-600 transition">แนวคิด</a>
+                <a href="#developer" class="hover:text-indigo-600 transition">ผู้พัฒนา</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="pt-32 pb-20 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-6 text-slate-900">เขียนโปรแกรมด้วย <span class="text-indigo-600">"ความรู้สึก"</span></h2>
+            <p class="text-xl text-slate-600 mb-8">Vibe Coding คือยุคใหม่ของการพัฒนาซอฟต์แวร์ที่เน้นผลลัพธ์และสัญชาตญาณ มากกว่าการนั่งเขียน Syntax ที่ซับซ้อน</p>
+            <button onclick="alert('ยินดีต้อนรับสู่โลกของ Vibe Coding!')" class="vibe-gradient text-white px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform">เริ่มต้นเรียนรู้</button>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-6xl mx-auto px-4 py-10">
+        <section id="about" class="mb-20">
+            <h3 class="text-3xl font-bold mb-6 border-l-4 border-indigo-500 pl-4">Vibe Coding คืออะไร?</h3>
+            <p class="text-lg leading-relaxed">คือแนวคิดที่รวมเอา AI มาเป็นคู่หูในการเขียนโปรแกรม โดยนักพัฒนาจะโฟกัสที่การ "บรรยายภาพรวมและผลลัพธ์ที่ต้องการ" (The Vibe) แล้วปล่อยให้ AI จัดการโครงสร้างและรายละเอียดในเชิงลึกให้โดยอัตโนมัติ</p>
+        </section>
+
+        <section id="concept" class="mb-20">
+            <h3 class="text-3xl font-bold mb-6 border-l-4 border-purple-500 pl-4">หัวใจของ Vibe</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <h4 class="text-xl font-bold mb-2">1. ความเร็ว</h4>
+                    <p>ลดเวลาในการเขียน Code พื้นฐานลงอย่างมหาศาล</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <h4 class="text-xl font-bold mb-2">2. ความคิดสร้างสรรค์</h4>
+                    <p>โฟกัสที่ไอเดียผลิตภัณฑ์มากกว่าความยุ่งยากของ Syntax</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <h4 class="text-xl font-bold mb-2">3. การทำงานร่วมกัน</h4>
+                    <p>AI ช่วยให้การแก้บั๊กและปรับปรุงโปรแกรมเป็นเรื่องง่าย</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="developer" class="bg-white p-10 rounded-3xl shadow-inner text-center">
+            <h3 class="text-2xl font-bold mb-4">ผู้พัฒนาเว็บไซต์</h3>
+            <p class="text-2xl text-indigo-600 font-medium">Kanyarat Thongin</p>
+            <p class="mt-2 text-slate-500">มุ่งมั่นที่จะนำพาเทคโนโลยีให้เข้าถึงทุกคนผ่าน Vibe Coding</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-slate-400">
+        &copy; 2026 Vibe Coding Community - All rights reserved.
+    </footer>
+
+</body>
+</html>
